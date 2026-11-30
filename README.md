@@ -3,6 +3,25 @@
 A dependency-free Python tool for checking numbered image sequences before
 using them in a scroll animation or publishing them to the web.
 
+## Real-world example: MR.BOX TEA scroll demo
+
+This beverage microsite uses an image sequence to animate a product as you
+scroll. Framecheck was run on one of the local demo's sequences before
+publication:
+
+```console
+$ python3 framecheck.py assets/frames
+ezgif-frame-: 150 files, 2.76 MiB total
+  Largest: ezgif-frame-003.jpg (52.6 KiB)
+```
+
+All 150 frame numbers in that sequence were consecutive. In a separate
+four-frame test, removing frame 3 produced:
+
+```text
+'frame_': missing frames 3.
+```
+
 ## Usage
 
 Requires Python 3.9 or newer. Run from the repository directory:
