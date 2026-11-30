@@ -5,9 +5,10 @@ using them in a scroll animation or publishing them to the web.
 
 ## Real-world example: MR.BOX TEA scroll demo
 
-This beverage microsite uses an image sequence to animate a product as you
-scroll. Framecheck was run on one of the local demo's sequences before
-publication:
+[**Watch the MR.BOX TEA scroll demo →**](https://mrbox-tea-astro.vercel.app/)
+
+The microsite uses an image sequence to animate a product as you scroll.
+Here is Framecheck's report from a local copy of one of the demo's sequences:
 
 ```console
 $ python3 framecheck.py assets/frames
